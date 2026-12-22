@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "9bbToz9TDK8=",
+  "dgSpecHash": "pSId0Uu019s=",
   "success": true,
   "projectFilePath": "C:\\Users\\youan\\Desktop\\knightBlazor\\knightBlazor\\knightBlazor\\knightBlazor.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\youan\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.16\\microsoft.aspnetcore.app.internal.assets.10.0.16.nupkg.sha512"
+    "C:\\Users\\youan\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.16\\microsoft.aspnetcore.app.internal.assets.10.0.16.nupkg.sha512",
+    "C:\\Users\\youan\\.nuget\\packages\\mudblazor\\9.17.0\\mudblazor.9.17.0.nupkg.sha512"
   ],
   "logs": []
 }

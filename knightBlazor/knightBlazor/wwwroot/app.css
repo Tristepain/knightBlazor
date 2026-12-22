@@ -58,3 +58,50 @@ h1:focus {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
     text-align: start;
 }
+
+
+/* Optionnel : police style jeu vidéo depuis Google Fonts */
+@import url('https://googleapis.com');
+
+.mario-start-btn {
+    font-family: 'Fredoka', sans-serif !important;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    color: #ffffff !important;
+    /* Dégradé jaune-orange façon Mario */
+    background: linear-gradient(180deg, #ffde00 0%, #ff9900 100%) !important;
+    /* Bordure épaisse et forme pilule */
+    border: 5px solid #ffffff !important;
+    border-radius: 50px !important;
+    padding: 16px 48px !important;
+    /* Contour noir sur le texte + effet relief 3D */
+    text-shadow: 2px 2px 0px #b34700, -1px -1px 0px #b34700 !important;
+    box-shadow: 0 8px 0 #b34700, 0 15px 25px rgba(0, 0, 0, 0.5) !important;
+    transition: transform 0.1s ease, box-shadow 0.1s ease !important;
+    animation: mario-pulse 1.5s infinite ease-in-out;
+}
+
+    /* Effet au survol de la souris */
+    .mario-start-btn:hover {
+        background: linear-gradient(180deg, #fff04d 0%, #ffad33 100%) !important;
+        transform: scale(1.05);
+    }
+
+    /* Effet bouton enfoncé quand on clique */
+    .mario-start-btn:active {
+        transform: translateY(6px) scale(0.98) !important;
+        box-shadow: 0 2px 0 #b34700, 0 5px 10px rgba(0, 0, 0, 0.5) !important;
+    }
+
+/* Animation de pulsation continue */
+@keyframes mario-pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+}

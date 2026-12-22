@@ -1,7 +1,21 @@
 ﻿@page "/"
+@layout EmptyLayout
+@rendermode InteractiveServer
 
 <PageTitle>Home</PageTitle>
 
-<h1>Hello, world!</h1>
+<audio id="homeMusic" src="/audio/theme.mp3" loop preload="auto"></audio>
+<audio id="startSound" src="/audio/oof.mp3" preload="auto"></audio>
 
-Welcome to your new app.
+<div class="d-flex justify-center align-end pb-12"
+     style="background-image: url('/img/home_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100vw;">
+            
+    <MudButton Class="mario-start-btn" OnClick="Start">
+        Démarrer
+    </MudButton>
+</div>
