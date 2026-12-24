@@ -1,1 +1,34 @@
+## Dossiers de build et de compilation
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio / Rider / VS Code
 .vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Fichiers temporaires et cache
+*.cache
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+## Résultats de tests et couverture
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+## Dépendances front-end (si utilisées avec Blazor)
+node_modules/
+wwwroot/lib/
+
